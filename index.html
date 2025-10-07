@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pro Chat App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="username-popup" id="username-popup">
+    <h3>Enter your name</h3>
+    <input type="text" id="username-input" placeholder="Your name">
+    <button id="username-btn">Start Chat</button>
+  </div>
+
+  <div class="chat-container" id="chat-container" style="display:none">
+    <h2>Chat Application</h2>
+    <div id="users-box" class="users-box"></div>
+    <div id="message-box" class="message-box"></div>
+    <input type="text" id="message-input" placeholder="Type your message...">
+    <button id="send-btn">Send</button>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="client.js"></script>
+</body>
+</html>
